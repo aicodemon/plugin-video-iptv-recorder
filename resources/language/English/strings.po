@@ -289,3 +289,75 @@ msgstr ""
 msgctxt "#30071"
 msgid "% is Wildcard"
 msgstr ""
+
+msgctxt "#30072"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30073"
+msgid "TV Shows"
+msgstr ""
+
+msgctxt "#30074"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#30075"
+msgid "Do Not Load Group"
+msgstr ""
+
+msgctxt "#30076"
+msgid "Delete ffmpeg"
+msgstr ""
+
+msgctxt "#30077"
+msgid "Add Daily Time Rule"
+msgstr ""
+
+msgctxt "#30078"
+msgid "Add Weekly Time Rule"
+msgstr ""
+
+msgctxt "#30079"
+msgid "Record and Play"
+msgstr ""
+
+msgctxt "#30080"
+msgid "Watch Weekly"
+msgstr ""
+
+msgctxt "#30081"
+msgid "Other"
+msgstr ""
+
+msgctxt "#30082"
+msgid "Select Groups To Load"
+msgstr ""
+
+msgctxt "#30083"
+msgid "Record Weekly"
+msgstr ""
+
+msgctxt "#30084"
+msgid "Maintenance"
+msgstr ""
+
+msgctxt "#30085"
+msgid "Load Group"
+msgstr ""
+
+msgctxt "#30086"
+msgid "Browse"
+msgstr ""
+
+msgctxt "#30087"
+msgid "Add One Time Rule"
+msgstr ""
+
+msgctxt "#30088"
+msgid "Categories"
+msgstr ""
+
+msgctxt "#30089"
+msgid "Remind Weekly"
+msgstr ""
